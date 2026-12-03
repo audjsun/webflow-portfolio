@@ -1,10 +1,10 @@
 /* ---------- Fonts (Metropolis, SIL Open Font License) ---------- */
-@font-face { font-family: "Metropolis"; src: url("../assets/fonts/Metropolis-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Metropolis"; src: url("../assets/fonts/Metropolis-RegularItalic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: "Metropolis"; src: url("../assets/fonts/Metropolis-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: "Metropolis"; src: url("../assets/fonts/Metropolis-SemiBold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: swap; }
-@font-face { font-family: "Metropolis"; src: url("../assets/fonts/Metropolis-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
-@font-face { font-family: "Metropolis"; src: url("../assets/fonts/Metropolis-BoldItalic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Metropolis"; src: url("Metropolis-Regular.otf") format("opentype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Metropolis"; src: url("Metropolis-RegularItalic.otf") format("opentype"); font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Metropolis"; src: url("Metropolis-Medium.otf") format("opentype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Metropolis"; src: url("Metropolis-SemiBold.otf") format("opentype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Metropolis"; src: url("Metropolis-Bold.otf") format("opentype"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Metropolis"; src: url("Metropolis-BoldItalic.otf") format("opentype"); font-weight: 700; font-style: italic; font-display: swap; }
 
 /* ---------- Base ---------- */
 :root {
@@ -89,7 +89,7 @@ a { color: inherit; }
   position: relative;
   min-height: 100vh;
   min-height: 100svh;
-  background: #000 url("../assets/img/maui-sunset.jpg") center 40% / cover no-repeat;
+  background: #000 url("maui-sunset.jpg") center 40% / cover no-repeat;
   display: flex;
   align-items: center;
 }
